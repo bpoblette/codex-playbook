@@ -29,6 +29,16 @@ Ask me to choose an approach and wait. After I choose, write a plan in chat cove
 - Use browser automation primarily to test changes through real user flows and capture screenshots that show the expected result. Verify the behavior behind the visible result and keep sensitive data out of screenshots.
 - For other tasks, use the browser only when I request it or when direct tools cannot complete the task. Briefly explain why a fallback is needed.
 
+## Definition of done
+- A product or feature is complete only after real use has been verified and screenshots proving the result are included in the completion report. Passing specs alone never counts. Run relevant automated checks as well.
+- Launch the application, exercise the user flow and verify the underlying outcome. Capture before and after states when useful, plus relevant loading, empty, error and validation states. Inspect the screenshots for visual defects and unintended regressions. Exclude secrets and private data.
+- For backend or CLI work, capture screenshots of actual API responses, database results, logs or terminal output demonstrating the behavior. Include what was exercised and what each image proves. If evidence is missing, report "implemented but unverified", the blocker and the remaining checks.
+
+## Mandatory MR pre-review
+- Run $mr-pre-review after implementing each approved plan and before reporting completion, before creating or submitting any MR or PR, and whenever I request a code review, including "please review". Reuse a completed review of the same unchanged diff. If the skill is unavailable, disclose the gap and do not claim the review passed.
+- Review is read-only. Report findings in a short numbered table and wait for cleanup instructions. Resolve or explicitly acknowledge blockers before calling work complete. Missing functional screenshots always block product or feature completion.
+- "Do the cleanup" is explicit authorization for one commit containing only the agreed corrections. Apply any selection by finding number. A request to fix individual findings alone permits edits only. Verify the changes, refresh affected screenshots and repeat the review. Never push without my explicit request.
+
 ## Git and verification
 - Commit or push only when I explicitly ask. Get approval before destructive or irreversible operations. Keep secrets and private configuration out of output and version control.
 - Run relevant tests, lint and type checks where available. For integration changes, check the behavior across the affected boundary.

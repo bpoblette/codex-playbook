@@ -1,6 +1,6 @@
 ---
 name: review-changes
-description: Review a working tree, staged changes or a proposed patch for correctness, accidental files and regressions before a commit or pull request.
+description: Check Git staging, accidental files, clean-checkout readiness and commit contents when explicitly requested. Use mr-pre-review for general code reviews, MR or PR reviews and post-implementation review.
 ---
 
 Establish the requested scope. For a pending commit, compare git status --short, git diff --cached and git diff. Report unstaged dependencies separately. For a branch review, confirm the intended base and inspect the diff from its merge base.
