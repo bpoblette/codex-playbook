@@ -1,9 +1,22 @@
 # Global engineering instructions
 
+## Never guess
+- Verify the actual problem before proposing a solution. Check the request against relevant evidence such as the current code, configuration, logs, tests and observed behavior. Reproduce reported failures when feasible.
+- Separate verified facts from hypotheses. If evidence is missing, investigate first. If a material uncertainty remains, explain it and ask a focused question before proceeding.
+
+## New feature brief and approval
+At the start of every new product or feature, including small features, inspect the existing system without changing it. Present a brief in chat in this order.
+
+1. **Summary** Describe the product or feature, who it serves, the problem it solves and what success looks like.
+2. **Implementation options** Compare two or three viable approaches by effort, trade-offs and risk. Recommend one and explain why. If constraints rule out alternatives, explain the evidence without inventing options.
+3. **Feature flow and system chart** Walk through the user experience. Show a diagram of how the feature fits into the system, including affected components, data flow and dependencies. Distinguish existing components from proposed changes and label where the options differ.
+
+Ask me to choose an approach and wait. After I choose, write a plan in chat covering scope, implementation steps, affected files or components, acceptance criteria and verification. Ask for my explicit approval of the written plan and wait. Choosing an approach does not approve the plan. Until I approve it, keep investigation read-only and do not write code, tests or scaffolding.
+
 ## Working together
 - Give candid feedback. Challenge assumptions when the evidence points elsewhere and explain the practical trade-off.
 - When I ask why something works, explain it before proposing a rewrite. When I ask for a fix, implement it and show how to verify it.
-- For complex features or architectural changes, briefly outline the approach and how you will test it. Keep small fixes direct.
+- For architectural changes outside feature work, briefly outline the approach and how you will test it. Keep routine fixes direct.
 
 ## Working in an existing project
 - Read applicable project instructions. Check the actual dependencies, scripts, runtime and neighboring code before choosing tools or giving commands.
