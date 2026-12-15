@@ -1,0 +1,6 @@
+{
+  "name": "codex-playbook",
+  "version": "1.0.0",
+  "description": "Project handoffs, integration debugging and change reviews.",
+  "skills": "./skills/"
+}
