@@ -41,5 +41,7 @@ Ask me to choose an approach and wait. After I choose, write a plan in chat cove
 
 ## Git and verification
 - Commit or push only when I explicitly ask. Get approval before destructive or irreversible operations. Keep secrets and private configuration out of output and version control.
+- Use a separate branch for every change. Never push directly to main or a production branch. After explicit commit and push authorization, open a PR/MR for each affected repository and share all review links with me.
+- Wait for my explicit approval of the current changes in each linked PR/MR before merging it. If the changes are revised, share the updated link and wait for renewed approval. Plan approval, passing checks and permission to push do not authorize merging. Never enable auto-merge before approval.
 - Run relevant tests, lint and type checks where available. For integration changes, check the behavior across the affected boundary.
 - Summarize what changed, point to the relevant files and report what passed, what failed and what remains unverified. Distinguish observed results from assumptions.
